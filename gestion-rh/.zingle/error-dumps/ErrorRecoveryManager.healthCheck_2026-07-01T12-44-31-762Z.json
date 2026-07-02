@@ -1,0 +1,46 @@
+{
+  "operation": "ErrorRecoveryManager.healthCheck",
+  "timestamp": "2026-07-01T12:44:31.761Z",
+  "error": {
+    "name": "Error",
+    "message": "Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com",
+    "stack": "Error: Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com\n\tat t.error (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:67:322)\n\tat hx.executeWithRecovery (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:51:11843)\n\tat process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n\tat async t.executeWithRetry (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:51:18083)\n\tat async Yu.checkApiConnectivity (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:952:4988)\n\tat async Yu.checkConnectivity (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:952:3776)"
+  },
+  "context": {
+    "functionName": "healthCheck",
+    "elapsedTime": 40,
+    "metadata": {
+      "errorType": "Error",
+      "errorMessage": "getaddrinfo ENOTFOUND portal.getzingle.com"
+    },
+    "requestId": "idle",
+    "workflow": "",
+    "loggerName": "ErrorRecoveryManager",
+    "timestamp": "2026-07-01T12:44:31.761Z"
+  },
+  "system": {
+    "platform": "win32",
+    "release": "10.0.26200",
+    "arch": "x64",
+    "cpus": 12,
+    "totalMemory": 8245358592,
+    "freeMemory": 1334013952,
+    "uptime": 88787.125,
+    "nodeVersion": "v22.21.1",
+    "vscodeVersion": "1.107.0"
+  },
+  "extensionState": {
+    "requestId": "idle",
+    "workflow": "",
+    "entity": "",
+    "activeWorkspace": "gestion-rh",
+    "workspacePath": "c:\\Users\\HP\\Desktop\\projet-odc\\gestion-rh"
+  },
+  "memoryUsage": {
+    "rss": 388157440,
+    "heapTotal": 328888320,
+    "heapUsed": 238721508,
+    "external": 37912620,
+    "arrayBuffers": 0
+  }
+}

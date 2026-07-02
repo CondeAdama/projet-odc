@@ -1,0 +1,39 @@
+{
+  "operation": "HttpApiClient.healthCheck",
+  "timestamp": "2026-07-01T12:48:42.425Z",
+  "error": {
+    "name": "Error",
+    "message": "getaddrinfo ENOTFOUND portal.getzingle.com",
+    "stack": "Error: getaddrinfo ENOTFOUND portal.getzingle.com\n\tat vx.from (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:51:33798)\n\tat mu.<anonymous> (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:59:10494)\n\tat mu.emit (node:events:531:35)\n\tat PQ.<computed> (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:58:1119)\n\tat ClientRequest.emit (node:events:531:35)\n\tat emitErrorEvent (node:_http_client:107:11)\n\tat TLSSocket.socketErrorListener (node:_http_client:574:5)\n\tat TLSSocket.emit (node:events:519:28)\n\tat emitErrorNT (node:internal/streams/destroy:170:8)\n\tat emitErrorCloseNT (node:internal/streams/destroy:129:3)\n\tat process.processTicksAndRejections (node:internal/process/task_queues:90:21)\n\tat Px.request (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:61:2227)\n\tat process.processTicksAndRejections (node:internal/process/task_queues:105:5)\n\tat async c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:65:10644\n\tat async hx.executeWithRecovery (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:51:11733)\n\tat async t.executeWithRetry (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:51:18083)\n\tat async Yu.checkApiConnectivity (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:952:4988)\n\tat async Yu.checkConnectivity (c:\\Users\\HP\\.antigravity\\extensions\\zingleai.zingleai-codebase2docs-0.1.156-universal\\dist\\extension.js:952:3776)"
+  },
+  "context": {
+    "attempt": 1,
+    "maxRetries": 3,
+    "willRetry": false
+  },
+  "system": {
+    "platform": "win32",
+    "release": "10.0.26200",
+    "arch": "x64",
+    "cpus": 12,
+    "totalMemory": 8245358592,
+    "freeMemory": 1305600000,
+    "uptime": 89037.796,
+    "nodeVersion": "v22.21.1",
+    "vscodeVersion": "1.107.0"
+  },
+  "extensionState": {
+    "requestId": "idle",
+    "workflow": "",
+    "entity": "",
+    "activeWorkspace": "gestion-rh",
+    "workspacePath": "c:\\Users\\HP\\Desktop\\projet-odc\\gestion-rh"
+  },
+  "memoryUsage": {
+    "rss": 222236672,
+    "heapTotal": 207048704,
+    "heapUsed": 188764024,
+    "external": 30485386,
+    "arrayBuffers": 0
+  }
+}

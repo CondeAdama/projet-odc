@@ -1,0 +1,1020 @@
+2026-07-01T12:40:47.407Z - Extension - INFO - [idle] Logging system initialized with file: c:\Users\HP\Desktop\projet-odc\gestion-rh\.zingle\output\log.txt
+2026-07-01T12:40:59.389Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available. Starting disconnection timeout tracking.
+2026-07-01T12:40:59.396Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 1
+2026-07-01T12:41:06.098Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 2
+2026-07-01T12:41:18.909Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 3
+2026-07-01T12:41:26.044Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 4
+2026-07-01T12:42:08.684Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 5
+2026-07-01T12:42:12.585Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 6
+2026-07-01T12:42:16.606Z - NetworkConnectivityService - WARN - [idle] Network disconnected: No internet connection available, retry count: 7
+2026-07-01T12:42:21.149Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:42:21.191Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 883ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:42:21.208Z - NetworkConnectivityService - WARN - [idle] [fn:writeFile(HttpApiClient.healthCheck_2026-07-01T12-42-21-193Z.json)] API unavailable: API server health check failed, retry count: 8
+2026-07-01T12:42:31.929Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:42:32.297Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 1472ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:42:51.166Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:42:51.180Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 135ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:42:51.191Z - NetworkConnectivityService - WARN - [idle] [fn:writeFile(HttpApiClient.healthCheck_2026-07-01T12-42-21-193Z.json)] API unavailable: API server health check failed, retry count: 10
+2026-07-01T12:43:01.429Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:43:01.439Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 129ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:43:01.448Z - NetworkConnectivityService - WARN - [idle] [fn:writeFile(HttpApiClient.healthCheck_2026-07-01T12-42-21-193Z.json)] API unavailable: API server health check failed, retry count: 11
+2026-07-01T12:43:11.490Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:43:11.501Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 85ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:43:11.510Z - NetworkConnectivityService - WARN - [idle] [fn:writeFile(HttpApiClient.healthCheck_2026-07-01T12-42-21-193Z.json)] API unavailable: API server health check failed, retry count: 12
+2026-07-01T12:43:31.944Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:43:31.953Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 76ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:43:31.960Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 13
+2026-07-01T12:43:42.180Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:43:42.188Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 70ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:43:42.197Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 14
+2026-07-01T12:43:52.750Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:43:52.756Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 49ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:43:52.763Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 15
+2026-07-01T12:44:03.288Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:44:03.293Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 40ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:44:03.300Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 16
+2026-07-01T12:44:12.246Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:44:12.250Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 40ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:44:12.255Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 17
+2026-07-01T12:44:31.761Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:44:31.767Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 54ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:44:31.773Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 18
+2026-07-01T12:44:42.394Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:44:42.402Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 71ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:44:42.408Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 19
+2026-07-01T12:44:52.895Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:44:52.900Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 47ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:44:52.909Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 20
+2026-07-01T12:45:01.778Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:01.783Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 32ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:01.789Z - NetworkConnectivityService - WARN - [idle] [fn:writeFile(HttpApiClient.healthCheck_2026-07-01T12-44-52-902Z.json)] API unavailable: API server health check failed, retry count: 21
+2026-07-01T12:45:15.354Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:15.360Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 41ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:15.367Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 22
+2026-07-01T12:45:22.015Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:22.022Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 53ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:22.029Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 23
+2026-07-01T12:45:31.789Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:31.795Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 50ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:31.802Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 24
+2026-07-01T12:45:42.197Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:42.201Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 38ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:42.208Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 25
+2026-07-01T12:45:51.779Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:45:51.786Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 38ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:45:51.791Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 26
+2026-07-01T12:46:02.587Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:02.593Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 217ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:02.599Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 27
+2026-07-01T12:46:11.951Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:11.957Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 35ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:11.962Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 28
+2026-07-01T12:46:21.872Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:21.880Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 42ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:21.888Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 29
+2026-07-01T12:46:32.662Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:32.670Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 53ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:32.677Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 30
+2026-07-01T12:46:42.057Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:42.062Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 55ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:42.081Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 31
+2026-07-01T12:46:51.833Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:46:51.839Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 41ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:46:51.845Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 32
+2026-07-01T12:47:02.456Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:02.464Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 52ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:02.471Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 33
+2026-07-01T12:47:12.098Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:12.102Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 40ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:12.108Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 34
+2026-07-01T12:47:22.060Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:22.065Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 47ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:22.072Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 35
+2026-07-01T12:47:33.233Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:33.243Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 230ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:33.249Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 36
+2026-07-01T12:47:41.859Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:41.866Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 47ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:41.871Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 37
+2026-07-01T12:47:52.936Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:47:52.943Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 54ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:47:52.951Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 38
+2026-07-01T12:48:02.119Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:02.131Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 69ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:02.141Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 39
+2026-07-01T12:48:12.109Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:12.114Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 31ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:12.120Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 40
+2026-07-01T12:48:22.075Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:22.081Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 34ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:22.092Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 41
+2026-07-01T12:48:31.880Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:31.885Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 43ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:31.890Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 42
+2026-07-01T12:48:42.424Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:42.428Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 266ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:42.433Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 43
+2026-07-01T12:48:53.059Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:48:53.065Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 44ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:48:53.071Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 44
+2026-07-01T12:49:01.946Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:01.951Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 42ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:01.959Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 45
+2026-07-01T12:49:13.019Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:13.030Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 100ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:13.040Z - NetworkConnectivityService - WARN - [idle] [stage:error, fn:healthCheck] API unavailable: API server health check failed, retry count: 46
+2026-07-01T12:49:21.964Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:21.969Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 47ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:21.974Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 47
+2026-07-01T12:49:32.133Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:32.138Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 45ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:32.146Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 48
+2026-07-01T12:49:42.106Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:42.111Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 40ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:42.117Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 49
+2026-07-01T12:49:51.963Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:49:51.968Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 31ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:49:51.974Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 50
+2026-07-01T12:50:02.138Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:50:02.143Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 42ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:50:02.151Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 51
+2026-07-01T12:50:13.230Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:50:13.239Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 79ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:50:13.246Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 52
+2026-07-01T12:50:22.080Z - ErrorRecoveryManager - ERROR - [idle] [fn:healthCheck] Operation HttpApiClient.healthCheck failed on attempt 1: - getaddrinfo ENOTFOUND portal.getzingle.com
+2026-07-01T12:50:22.089Z - HttpApiClient - ERROR - [idle] [stage:error, fn:healthCheck] HttpApiClient.healthCheck failed after 60ms - getaddrinfo ENOTFOUND portal.getzingle.com
+Stack: Error: getaddrinfo ENOTFOUND portal.getzingle.com
+	at vx.from (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:33798)
+	at mu.<anonymous> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:59:10494)
+	at mu.emit (node:events:531:35)
+	at PQ.<computed> (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:58:1119)
+	at ClientRequest.emit (node:events:531:35)
+	at emitErrorEvent (node:_http_client:107:11)
+	at TLSSocket.socketErrorListener (node:_http_client:574:5)
+	at TLSSocket.emit (node:events:519:28)
+	at emitErrorNT (node:internal/streams/destroy:170:8)
+	at emitErrorCloseNT (node:internal/streams/destroy:129:3)
+	at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+	at Px.request (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:61:2227)
+	at process.processTicksAndRejections (node:internal/process/task_queues:105:5)
+	at async c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:65:10644
+	at async hx.executeWithRecovery (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:11733)
+	at async t.executeWithRetry (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:51:18083)
+	at async Yu.checkApiConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:4988)
+	at async Yu.checkConnectivity (c:\Users\HP\.antigravity\extensions\zingleai.zingleai-codebase2docs-0.1.156-universal\dist\extension.js:952:3776)
+2026-07-01T12:50:22.098Z - NetworkConnectivityService - WARN - [idle] [fn:healthCheck] API unavailable: API server health check failed, retry count: 53
